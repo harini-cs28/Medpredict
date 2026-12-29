@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from fastapi import FastAPI, Response, status
 
+from backend.app.api.risk import router as risk_router
 from backend.app.core.config import get_settings
 from backend.app.database.session import check_database_health
 
@@ -19,8 +20,10 @@ app = FastAPI(
         "Intelligent Early Medicine Shortage Prediction and Risk Intelligence System. "
         "Uses synthetic academic simulation data."
     ),
-    version="0.3.0",
+    version="0.7.0",
 )
+
+app.include_router(risk_router)
 
 
 @app.get("/api/health", tags=["Health"])

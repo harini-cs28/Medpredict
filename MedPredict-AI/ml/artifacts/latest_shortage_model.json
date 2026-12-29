@@ -1,0 +1,10 @@
+{
+  "model_version": "v1.0.0",
+  "models_by_horizon": {
+    "7": "shortage_models_h7_v1.0.0.joblib",
+    "14": "shortage_models_h14_v1.0.0.joblib",
+    "30": "shortage_models_h30_v1.0.0.joblib"
+  },
+  "metrics_json": "shortage_prediction_metrics_v1.0.0.json",
+  "comparison_chart": "shortage_comparison_v1.0.0.png"
+}

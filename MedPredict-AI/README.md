@@ -41,9 +41,9 @@ MedPredict-AI/
 - [x] Phase 2: Synthetic data generation and validation
 - [x] Phase 3: PostgreSQL schema and database integration
 - [x] Phase 4: Demand forecasting model
-- [ ] Phase 5: Shortage classification model
-- [ ] Phase 6: Model evaluation and SHAP explanations
-- [ ] Phase 7: Risk intelligence and recommendation engine
+- [x] Phase 5: Shortage classification model
+- [x] Phase 6: Model evaluation and SHAP explanations
+- [x] Phase 7: Risk intelligence and recommendation engine
 - [ ] Phase 8: FastAPI integration
 - [ ] Phase 9: React frontend
 - [ ] Phase 10: Complete testing and documentation

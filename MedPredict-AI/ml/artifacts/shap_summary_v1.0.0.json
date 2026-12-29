@@ -1,0 +1,576 @@
+{
+  "task": "shap_explainability_and_calibration",
+  "model_version": "v1.0.0",
+  "generated_at_utc": "2026-12-29T14:00:27.724254+00:00",
+  "is_synthetic": true,
+  "explainer_type": "shap.TreeExplainer",
+  "additivity_verification": {
+    "7": {
+      "n_samples_evaluated": 1500,
+      "base_value_log_odds": -2.35771,
+      "max_additivity_error": 0.0,
+      "passed": true
+    },
+    "14": {
+      "n_samples_evaluated": 1500,
+      "base_value_log_odds": -1.894437,
+      "max_additivity_error": 0.0,
+      "passed": true
+    },
+    "30": {
+      "n_samples_evaluated": 1500,
+      "base_value_log_odds": -0.750599,
+      "max_additivity_error": 0.0,
+      "passed": true
+    }
+  },
+  "global_importance_by_horizon": {
+    "7": [
+      {
+        "feature": "stock_to_lead_time_ratio",
+        "label": "Stock-to-lead-time ratio",
+        "mean_abs_shap": 1.35383,
+        "mean_shap": 0.23146,
+        "importance_share": 0.4925
+      },
+      {
+        "feature": "forecast_coverage_ratio_7d",
+        "label": "Stock / 7-day forecast ratio",
+        "mean_abs_shap": 0.56087,
+        "mean_shap": -0.04414,
+        "importance_share": 0.2041
+      },
+      {
+        "feature": "expected_lead_time_days",
+        "label": "Expected supplier lead time (days)",
+        "mean_abs_shap": 0.25268,
+        "mean_shap": -0.04446,
+        "importance_share": 0.0919
+      },
+      {
+        "feature": "stock_coverage_days",
+        "label": "Stock coverage (days)",
+        "mean_abs_shap": 0.15509,
+        "mean_shap": -0.03476,
+        "importance_share": 0.0564
+      },
+      {
+        "feature": "demand_volatility",
+        "label": "Demand volatility (14d)",
+        "mean_abs_shap": 0.07965,
+        "mean_shap": -0.01003,
+        "importance_share": 0.029
+      },
+      {
+        "feature": "historical_shortage_freq_90d",
+        "label": "Historical shortage frequency (90d)",
+        "mean_abs_shap": 0.07783,
+        "mean_shap": 0.00697,
+        "importance_share": 0.0283
+      },
+      {
+        "feature": "supplier_delivery_reliability",
+        "label": "Supplier delivery reliability",
+        "mean_abs_shap": 0.03549,
+        "mean_shap": -0.02505,
+        "importance_share": 0.0129
+      },
+      {
+        "feature": "month",
+        "label": "Calendar month",
+        "mean_abs_shap": 0.02906,
+        "mean_shap": -0.02688,
+        "importance_share": 0.0106
+      },
+      {
+        "feature": "days_since_last_receipt",
+        "label": "Days since last stock receipt",
+        "mean_abs_shap": 0.02714,
+        "mean_shap": 0.00566,
+        "importance_share": 0.0099
+      },
+      {
+        "feature": "forecast_demand_7d",
+        "label": "Forecasted 7-day demand",
+        "mean_abs_shap": 0.02615,
+        "mean_shap": 0.00744,
+        "importance_share": 0.0095
+      },
+      {
+        "feature": "inventory_position_coverage_days",
+        "label": "Inventory position coverage (days)",
+        "mean_abs_shap": 0.02268,
+        "mean_shap": 0.01063,
+        "importance_share": 0.0083
+      },
+      {
+        "feature": "supplier_delay_rate",
+        "label": "Historical supplier delay rate",
+        "mean_abs_shap": 0.02025,
+        "mean_shap": 0.00306,
+        "importance_share": 0.0074
+      },
+      {
+        "feature": "avg_demand_30",
+        "label": "30-day average demand",
+        "mean_abs_shap": 0.02019,
+        "mean_shap": 0.00397,
+        "importance_share": 0.0073
+      },
+      {
+        "feature": "available_stock",
+        "label": "Available stock",
+        "mean_abs_shap": 0.01958,
+        "mean_shap": 0.00703,
+        "importance_share": 0.0071
+      },
+      {
+        "feature": "supplier_avg_delay_days",
+        "label": "Supplier average delay (days)",
+        "mean_abs_shap": 0.01739,
+        "mean_shap": 0.00889,
+        "importance_share": 0.0063
+      },
+      {
+        "feature": "demand_growth_rate",
+        "label": "Demand growth rate (7d vs 30d)",
+        "mean_abs_shap": 0.01387,
+        "mean_shap": 0.00041,
+        "importance_share": 0.005
+      },
+      {
+        "feature": "recent_demand_trend",
+        "label": "Recent demand trend (7d vs 14d)",
+        "mean_abs_shap": 0.01016,
+        "mean_shap": -0.0002,
+        "importance_share": 0.0037
+      },
+      {
+        "feature": "incoming_po_quantity",
+        "label": "Incoming open PO quantity",
+        "mean_abs_shap": 0.00883,
+        "mean_shap": -0.003,
+        "importance_share": 0.0032
+      },
+      {
+        "feature": "avg_demand_7",
+        "label": "7-day average demand",
+        "mean_abs_shap": 0.00691,
+        "mean_shap": -0.00136,
+        "importance_share": 0.0025
+      },
+      {
+        "feature": "avg_demand_14",
+        "label": "14-day average demand",
+        "mean_abs_shap": 0.00669,
+        "mean_shap": -0.00233,
+        "importance_share": 0.0024
+      },
+      {
+        "feature": "is_critical",
+        "label": "Critical medicine flag",
+        "mean_abs_shap": 0.00208,
+        "mean_shap": -0.00028,
+        "importance_share": 0.0008
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of week",
+        "mean_abs_shap": 0.00119,
+        "mean_shap": -3e-05,
+        "importance_share": 0.0004
+      },
+      {
+        "feature": "has_overdue_open_po",
+        "label": "Overdue open purchase order",
+        "mean_abs_shap": 0.00104,
+        "mean_shap": -7e-05,
+        "importance_share": 0.0004
+      },
+      {
+        "feature": "supplier_missing",
+        "label": "Missing supplier metadata",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0,
+        "importance_share": 0.0
+      }
+    ],
+    "14": [
+      {
+        "feature": "stock_to_lead_time_ratio",
+        "label": "Stock-to-lead-time ratio",
+        "mean_abs_shap": 1.18174,
+        "mean_shap": 0.25999,
+        "importance_share": 0.3676
+      },
+      {
+        "feature": "expected_lead_time_days",
+        "label": "Expected supplier lead time (days)",
+        "mean_abs_shap": 0.90595,
+        "mean_shap": -0.20441,
+        "importance_share": 0.2818
+      },
+      {
+        "feature": "forecast_coverage_ratio_14d",
+        "label": "Stock / 14-day forecast ratio",
+        "mean_abs_shap": 0.2279,
+        "mean_shap": -0.01285,
+        "importance_share": 0.0709
+      },
+      {
+        "feature": "historical_shortage_freq_90d",
+        "label": "Historical shortage frequency (90d)",
+        "mean_abs_shap": 0.12358,
+        "mean_shap": 0.02842,
+        "importance_share": 0.0384
+      },
+      {
+        "feature": "month",
+        "label": "Calendar month",
+        "mean_abs_shap": 0.10727,
+        "mean_shap": -0.08024,
+        "importance_share": 0.0334
+      },
+      {
+        "feature": "supplier_delivery_reliability",
+        "label": "Supplier delivery reliability",
+        "mean_abs_shap": 0.09072,
+        "mean_shap": -0.03053,
+        "importance_share": 0.0282
+      },
+      {
+        "feature": "days_since_last_receipt",
+        "label": "Days since last stock receipt",
+        "mean_abs_shap": 0.08142,
+        "mean_shap": 0.01671,
+        "importance_share": 0.0253
+      },
+      {
+        "feature": "supplier_avg_delay_days",
+        "label": "Supplier average delay (days)",
+        "mean_abs_shap": 0.06771,
+        "mean_shap": 0.03804,
+        "importance_share": 0.0211
+      },
+      {
+        "feature": "inventory_position_coverage_days",
+        "label": "Inventory position coverage (days)",
+        "mean_abs_shap": 0.06648,
+        "mean_shap": 0.00431,
+        "importance_share": 0.0207
+      },
+      {
+        "feature": "demand_volatility",
+        "label": "Demand volatility (14d)",
+        "mean_abs_shap": 0.0589,
+        "mean_shap": -0.01076,
+        "importance_share": 0.0183
+      },
+      {
+        "feature": "avg_demand_30",
+        "label": "30-day average demand",
+        "mean_abs_shap": 0.05371,
+        "mean_shap": 0.00023,
+        "importance_share": 0.0167
+      },
+      {
+        "feature": "forecast_demand_14d",
+        "label": "Forecasted 14-day demand",
+        "mean_abs_shap": 0.05291,
+        "mean_shap": 0.00852,
+        "importance_share": 0.0165
+      },
+      {
+        "feature": "supplier_delay_rate",
+        "label": "Historical supplier delay rate",
+        "mean_abs_shap": 0.0519,
+        "mean_shap": 0.00118,
+        "importance_share": 0.0161
+      },
+      {
+        "feature": "stock_coverage_days",
+        "label": "Stock coverage (days)",
+        "mean_abs_shap": 0.04968,
+        "mean_shap": -0.00417,
+        "importance_share": 0.0155
+      },
+      {
+        "feature": "is_critical",
+        "label": "Critical medicine flag",
+        "mean_abs_shap": 0.02328,
+        "mean_shap": 0.00342,
+        "importance_share": 0.0072
+      },
+      {
+        "feature": "avg_demand_14",
+        "label": "14-day average demand",
+        "mean_abs_shap": 0.01837,
+        "mean_shap": 0.00217,
+        "importance_share": 0.0057
+      },
+      {
+        "feature": "avg_demand_7",
+        "label": "7-day average demand",
+        "mean_abs_shap": 0.01789,
+        "mean_shap": -0.00094,
+        "importance_share": 0.0056
+      },
+      {
+        "feature": "demand_growth_rate",
+        "label": "Demand growth rate (7d vs 30d)",
+        "mean_abs_shap": 0.01535,
+        "mean_shap": -0.00253,
+        "importance_share": 0.0048
+      },
+      {
+        "feature": "recent_demand_trend",
+        "label": "Recent demand trend (7d vs 14d)",
+        "mean_abs_shap": 0.00963,
+        "mean_shap": -0.00037,
+        "importance_share": 0.003
+      },
+      {
+        "feature": "available_stock",
+        "label": "Available stock",
+        "mean_abs_shap": 0.00485,
+        "mean_shap": -0.00039,
+        "importance_share": 0.0015
+      },
+      {
+        "feature": "incoming_po_quantity",
+        "label": "Incoming open PO quantity",
+        "mean_abs_shap": 0.00437,
+        "mean_shap": -0.00022,
+        "importance_share": 0.0014
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of week",
+        "mean_abs_shap": 0.00099,
+        "mean_shap": -0.0,
+        "importance_share": 0.0003
+      },
+      {
+        "feature": "has_overdue_open_po",
+        "label": "Overdue open purchase order",
+        "mean_abs_shap": 0.00044,
+        "mean_shap": 7e-05,
+        "importance_share": 0.0001
+      },
+      {
+        "feature": "supplier_missing",
+        "label": "Missing supplier metadata",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0,
+        "importance_share": 0.0
+      }
+    ],
+    "30": [
+      {
+        "feature": "expected_lead_time_days",
+        "label": "Expected supplier lead time (days)",
+        "mean_abs_shap": 1.99025,
+        "mean_shap": 0.01988,
+        "importance_share": 0.514
+      },
+      {
+        "feature": "stock_to_lead_time_ratio",
+        "label": "Stock-to-lead-time ratio",
+        "mean_abs_shap": 0.56176,
+        "mean_shap": -0.02007,
+        "importance_share": 0.1451
+      },
+      {
+        "feature": "supplier_delivery_reliability",
+        "label": "Supplier delivery reliability",
+        "mean_abs_shap": 0.21103,
+        "mean_shap": -0.01409,
+        "importance_share": 0.0545
+      },
+      {
+        "feature": "month",
+        "label": "Calendar month",
+        "mean_abs_shap": 0.1826,
+        "mean_shap": -0.12086,
+        "importance_share": 0.0472
+      },
+      {
+        "feature": "historical_shortage_freq_90d",
+        "label": "Historical shortage frequency (90d)",
+        "mean_abs_shap": 0.13512,
+        "mean_shap": 0.00277,
+        "importance_share": 0.0349
+      },
+      {
+        "feature": "avg_demand_30",
+        "label": "30-day average demand",
+        "mean_abs_shap": 0.12331,
+        "mean_shap": 0.00578,
+        "importance_share": 0.0318
+      },
+      {
+        "feature": "supplier_delay_rate",
+        "label": "Historical supplier delay rate",
+        "mean_abs_shap": 0.10795,
+        "mean_shap": -0.02762,
+        "importance_share": 0.0279
+      },
+      {
+        "feature": "supplier_avg_delay_days",
+        "label": "Supplier average delay (days)",
+        "mean_abs_shap": 0.10652,
+        "mean_shap": 0.08948,
+        "importance_share": 0.0275
+      },
+      {
+        "feature": "forecast_demand_30d",
+        "label": "Forecasted 30-day demand",
+        "mean_abs_shap": 0.09342,
+        "mean_shap": 0.00571,
+        "importance_share": 0.0241
+      },
+      {
+        "feature": "avg_demand_14",
+        "label": "14-day average demand",
+        "mean_abs_shap": 0.08486,
+        "mean_shap": 0.0167,
+        "importance_share": 0.0219
+      },
+      {
+        "feature": "days_since_last_receipt",
+        "label": "Days since last stock receipt",
+        "mean_abs_shap": 0.0544,
+        "mean_shap": 0.004,
+        "importance_share": 0.014
+      },
+      {
+        "feature": "demand_volatility",
+        "label": "Demand volatility (14d)",
+        "mean_abs_shap": 0.05375,
+        "mean_shap": -0.01348,
+        "importance_share": 0.0139
+      },
+      {
+        "feature": "forecast_coverage_ratio_30d",
+        "label": "Stock / 30-day forecast ratio",
+        "mean_abs_shap": 0.04772,
+        "mean_shap": 0.00324,
+        "importance_share": 0.0123
+      },
+      {
+        "feature": "inventory_position_coverage_days",
+        "label": "Inventory position coverage (days)",
+        "mean_abs_shap": 0.04255,
+        "mean_shap": 0.00659,
+        "importance_share": 0.011
+      },
+      {
+        "feature": "avg_demand_7",
+        "label": "7-day average demand",
+        "mean_abs_shap": 0.02248,
+        "mean_shap": 0.0025,
+        "importance_share": 0.0058
+      },
+      {
+        "feature": "stock_coverage_days",
+        "label": "Stock coverage (days)",
+        "mean_abs_shap": 0.01505,
+        "mean_shap": 0.00112,
+        "importance_share": 0.0039
+      },
+      {
+        "feature": "is_critical",
+        "label": "Critical medicine flag",
+        "mean_abs_shap": 0.01041,
+        "mean_shap": 0.00336,
+        "importance_share": 0.0027
+      },
+      {
+        "feature": "available_stock",
+        "label": "Available stock",
+        "mean_abs_shap": 0.01008,
+        "mean_shap": -3e-05,
+        "importance_share": 0.0026
+      },
+      {
+        "feature": "incoming_po_quantity",
+        "label": "Incoming open PO quantity",
+        "mean_abs_shap": 0.00791,
+        "mean_shap": -5e-05,
+        "importance_share": 0.002
+      },
+      {
+        "feature": "demand_growth_rate",
+        "label": "Demand growth rate (7d vs 30d)",
+        "mean_abs_shap": 0.00751,
+        "mean_shap": -0.00095,
+        "importance_share": 0.0019
+      },
+      {
+        "feature": "recent_demand_trend",
+        "label": "Recent demand trend (7d vs 14d)",
+        "mean_abs_shap": 0.00372,
+        "mean_shap": 7e-05,
+        "importance_share": 0.001
+      },
+      {
+        "feature": "supplier_missing",
+        "label": "Missing supplier metadata",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0,
+        "importance_share": 0.0
+      },
+      {
+        "feature": "has_overdue_open_po",
+        "label": "Overdue open purchase order",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0,
+        "importance_share": 0.0
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of week",
+        "mean_abs_shap": 0.0,
+        "mean_shap": 0.0,
+        "importance_share": 0.0
+      }
+    ]
+  },
+  "calibration_summary": {
+    "7": {
+      "logistic_regression": {
+        "brier_score": 0.0631,
+        "ece": 0.0234
+      },
+      "lightgbm_classifier": {
+        "brier_score": 0.0623,
+        "ece": 0.0402
+      }
+    },
+    "14": {
+      "logistic_regression": {
+        "brier_score": 0.1017,
+        "ece": 0.0286
+      },
+      "lightgbm_classifier": {
+        "brier_score": 0.1013,
+        "ece": 0.0413
+      }
+    },
+    "30": {
+      "logistic_regression": {
+        "brier_score": 0.1069,
+        "ece": 0.0505
+      },
+      "lightgbm_classifier": {
+        "brier_score": 0.1076,
+        "ece": 0.0572
+      }
+    }
+  },
+  "artifacts": {
+    "shap_summary_json": "shap_summary_v1.0.0.json",
+    "shap_chart": "shap_global_importance_v1.0.0.png",
+    "calibration_chart": "shortage_calibration_v1.0.0.png"
+  }
+}
