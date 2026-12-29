@@ -1,0 +1,7 @@
+{
+  "model_version": "v1.0.0",
+  "lightgbm_model": "demand_forecaster_lgbm_v1.0.0.joblib",
+  "baseline_model": "demand_baseline_ma14_v1.0.0.joblib",
+  "metrics_json": "demand_forecast_metrics_v1.0.0.json",
+  "comparison_chart": "demand_forecast_comparison_v1.0.0.png"
+}

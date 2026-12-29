@@ -1,0 +1,51 @@
+medicine_id,medicine_name,generic_name,category,dosage_form,unit_of_measure,unit_cost,is_critical,shelf_life_days,primary_supplier_id,base_daily_demand,demand_pattern,reorder_point,target_stock_level,min_order_quantity,safety_stock_days
+MED-001,Amoxicillin 500mg,Amoxicillin,Antibiotic,Capsule,units,0.42,True,730,SUP-003,65.0,seasonal_winter,426,1625,300,3.0
+MED-002,Azithromycin 250mg,Azithromycin,Antibiotic,Tablet,units,0.95,True,730,SUP-006,42.0,seasonal_winter,410,1344,200,3.0
+MED-003,Ciprofloxacin 500mg,Ciprofloxacin,Antibiotic,Tablet,units,0.78,True,900,SUP-004,34.0,steady,278,918,150,3.5
+MED-004,Cephalexin 500mg,Cephalexin,Antibiotic,Capsule,units,0.56,False,730,SUP-001,30.0,seasonal_winter,220,750,150,4.0
+MED-005,Doxycycline 100mg,Doxycycline,Antibiotic,Capsule,units,0.68,True,730,SUP-008,22.0,seasonal_summer,230,704,120,2.5
+MED-006,Paracetamol 500mg,Acetaminophen,Analgesic,Tablet,units,0.12,True,1095,SUP-001,110.0,seasonal_winter,770,2750,500,4.0
+MED-007,Ibuprofen 400mg,Ibuprofen,Analgesic,Tablet,units,0.18,False,1095,SUP-002,88.0,steady,607,2200,400,3.5
+MED-008,Diclofenac 50mg,Diclofenac Sodium,Analgesic,Tablet,units,0.31,False,900,SUP-009,40.0,steady,367,1160,200,4.0
+MED-009,Tramadol 50mg,Tramadol,Analgesic,Capsule,units,0.85,True,730,SUP-007,24.0,episodic_high_var,187,648,100,3.0
+MED-010,Naproxen 250mg,Naproxen,Analgesic,Tablet,units,0.29,False,900,SUP-005,36.0,steady,330,1008,200,4.5
+MED-011,Amlodipine 5mg,Amlodipine,Cardiovascular,Tablet,units,0.24,True,1095,SUP-001,72.0,steady,622,2088,350,5.0
+MED-012,Lisinopril 10mg,Lisinopril,Cardiovascular,Tablet,units,0.28,True,1095,SUP-002,64.0,steady,492,1792,300,4.0
+MED-013,Losartan 50mg,Losartan,Cardiovascular,Tablet,units,0.36,True,900,SUP-004,58.0,steady,418,1508,250,3.0
+MED-014,Atorvastatin 20mg,Atorvastatin,Cardiovascular,Tablet,units,0.34,True,1095,SUP-005,82.0,steady,739,2378,400,4.5
+MED-015,Clopidogrel 75mg,Clopidogrel,Cardiovascular,Tablet,units,0.72,True,730,SUP-006,28.0,steady,277,840,120,3.0
+MED-016,Metoprolol 50mg,Metoprolol Tartrate,Cardiovascular,Tablet,units,0.26,True,900,SUP-003,50.0,steady,374,1350,250,3.5
+MED-017,Metformin 500mg,Metformin HCl,Antidiabetic,Tablet,units,0.19,True,1095,SUP-001,95.0,steady,741,2565,450,4.5
+MED-018,Glimepiride 2mg,Glimepiride,Antidiabetic,Tablet,units,0.44,True,900,SUP-009,38.0,steady,291,1026,180,3.5
+MED-019,Insulin Glargine 100U/mL,Insulin Glargine,Antidiabetic,Pen,pens,18.5,True,365,SUP-008,18.0,steady,188,540,80,2.5
+MED-020,Sitagliptin 100mg,Sitagliptin,Antidiabetic,Tablet,units,2.4,True,730,SUP-007,26.0,steady,203,702,120,3.0
+MED-021,Insulin Aspart 100U/mL,Insulin Aspart,Antidiabetic,Vial,vials,16.2,True,365,SUP-010,14.0,episodic_high_var,157,448,60,2.5
+MED-022,Salbutamol Inhaler 100mcg,Albuterol,Respiratory,Inhaler,inhalers,4.8,True,730,SUP-006,32.0,seasonal_winter,308,992,150,3.0
+MED-023,Budesonide Inhaler 200mcg,Budesonide,Respiratory,Inhaler,inhalers,11.4,True,730,SUP-008,16.0,seasonal_winter,182,512,80,3.0
+MED-024,Montelukast 10mg,Montelukast Sodium,Respiratory,Tablet,units,0.62,False,900,SUP-002,44.0,seasonal_summer,338,1188,200,4.0
+MED-025,Fluticasone Nasal Spray,Fluticasone Propionate,Respiratory,Spray,bottles,6.2,False,730,SUP-003,20.0,seasonal_summer,146,520,100,3.5
+MED-026,Dextromethorphan Syrup,Dextromethorphan,Respiratory,Syrup,bottles,3.1,False,540,SUP-004,27.0,seasonal_winter,174,675,120,2.5
+MED-027,Omeprazole 20mg,Omeprazole,Gastrointestinal,Capsule,units,0.33,True,900,SUP-005,76.0,steady,620,2128,350,4.0
+MED-028,Pantoprazole 40mg,Pantoprazole,Gastrointestinal,Tablet,units,0.48,True,900,SUP-009,48.0,steady,359,1296,220,3.5
+MED-029,Ondansetron 4mg,Ondansetron,Gastrointestinal,Tablet,units,0.92,True,730,SUP-007,29.0,episodic_high_var,204,754,140,2.5
+MED-030,ORS Electrolyte Sachet,Oral Rehydration Salts,Gastrointestinal,Powder,sachets,0.28,True,730,SUP-003,55.0,seasonal_summer,343,1375,250,3.0
+MED-031,Loperamide 2mg,Loperamide,Gastrointestinal,Capsule,units,0.22,False,900,SUP-001,34.0,seasonal_summer,238,884,160,4.0
+MED-032,Cetirizine 10mg,Cetirizine HCl,Allergy,Tablet,units,0.16,False,1095,SUP-002,60.0,seasonal_summer,414,1560,300,3.5
+MED-033,Loratadine 10mg,Loratadine,Allergy,Tablet,units,0.2,False,1095,SUP-005,45.0,seasonal_summer,405,1260,220,4.5
+MED-034,Hydrocortisone Cream 1%,Hydrocortisone,Dermatology,Cream,tubes,2.15,False,730,SUP-009,21.0,seasonal_summer,161,567,100,3.5
+MED-035,Mupirocin Ointment 2%,Mupirocin,Dermatology,Ointment,tubes,5.4,True,730,SUP-004,15.0,steady,108,390,80,3.0
+MED-036,Clotrimazole Cream 1%,Clotrimazole,Dermatology,Cream,tubes,1.95,False,730,SUP-001,24.0,seasonal_summer,175,624,120,4.0
+MED-037,Sertraline 50mg,Sertraline,CNS,Tablet,units,0.58,True,900,SUP-002,46.0,steady,353,1288,220,4.0
+MED-038,Levetiracetam 500mg,Levetiracetam,CNS,Tablet,units,1.65,True,730,SUP-006,20.0,steady,192,600,100,3.0
+MED-039,Gabapentin 300mg,Gabapentin,CNS,Capsule,units,0.49,False,900,SUP-003,38.0,steady,284,1026,180,3.5
+MED-040,Sumatriptan 50mg,Sumatriptan,CNS,Tablet,units,3.1,False,730,SUP-007,11.0,episodic_high_var,86,308,60,3.0
+MED-041,Levothyroxine 50mcg,Levothyroxine,Endocrine,Tablet,units,0.25,True,730,SUP-005,54.0,steady,482,1566,250,4.5
+MED-042,Oseltamivir 75mg,Oseltamivir,Antiviral,Capsule,units,4.6,True,730,SUP-010,14.0,seasonal_winter,162,462,70,2.5
+MED-043,Acyclovir 400mg,Acyclovir,Antiviral,Tablet,units,0.98,True,900,SUP-004,19.0,episodic_high_var,140,494,100,3.0
+MED-044,Epinephrine Auto-Injector,Epinephrine,Emergency,Injector,units,42.0,True,365,SUP-010,5.5,slow_mover,62,187,30,2.5
+MED-045,Naloxone Nasal Spray 4mg,Naloxone,Emergency,Spray,units,28.0,True,540,SUP-008,4.0,slow_mover,42,128,20,2.5
+MED-046,Warfarin 5mg,Warfarin Sodium,Cardiovascular,Tablet,units,0.52,True,730,SUP-009,6.5,slow_mover,55,188,40,4.0
+MED-047,Colchicine 0.5mg,Colchicine,Specialty,Tablet,units,1.35,False,730,SUP-006,3.2,slow_mover,32,102,30,3.0
+MED-048,Digoxin 0.25mg,Digoxin,Cardiovascular,Tablet,units,0.64,True,900,SUP-007,2.8,slow_mover,25,87,30,3.5
+MED-049,Hydroxychloroquine 200mg,Hydroxychloroquine,Specialty,Tablet,units,0.9,True,900,SUP-003,5.0,slow_mover,38,140,40,3.5
+MED-050,Methotrexate 2.5mg,Methotrexate,Specialty,Tablet,units,1.8,True,730,SUP-001,2.2,slow_mover,17,62,20,4.5

@@ -1,0 +1,11 @@
+supplier_id,supplier_name,region,expected_lead_time_days,delay_probability,mean_delay_days,max_delay_days,partial_delivery_probability,min_fill_rate,reliability_score,contact_email,is_active
+SUP-001,ApexCare Pharma Logistics,Domestic - North,3,0.08,1.5,4,0.04,0.85,99.0,orders@apexcare-sim.example,True
+SUP-002,Meridian BioSupply,Domestic - West,4,0.14,2.2,6,0.07,0.8,97.93,supply@meridian-sim.example,True
+SUP-003,Crestline Generics,Domestic - South,5,0.22,3.5,9,0.12,0.72,94.9,dispatch@crestline-sim.example,True
+SUP-004,NovaMed Distribution,Regional - East,6,0.28,4.2,11,0.16,0.68,92.22,ops@novamed-sim.example,True
+SUP-005,Helios Health Wholesale,Domestic - Central,4,0.11,1.8,5,0.05,0.84,98.73,orders@helios-sim.example,True
+SUP-006,PacificRim Therapeutics,International - APAC,10,0.4,6.0,15,0.24,0.6,84.64,intl@pacificrim-sim.example,True
+SUP-007,Vanguard Rx Partners,Regional - West,7,0.34,5.0,13,0.2,0.65,89.0,trade@vanguardrx-sim.example,True
+SUP-008,StrataMed Imports,International - EU,12,0.48,7.2,18,0.28,0.55,78.62,logistics@stratamed-sim.example,True
+SUP-009,Beacon Pharma Group,Domestic - East,5,0.18,2.8,8,0.1,0.78,96.66,fulfillment@beacon-sim.example,True
+SUP-010,Orion Global Meds,International - Hub,14,0.52,8.0,20,0.32,0.52,74.14,desk@orionglobal-sim.example,True

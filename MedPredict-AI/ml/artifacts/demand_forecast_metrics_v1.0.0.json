@@ -1,0 +1,362 @@
+{
+  "task": "demand_forecasting",
+  "target_column": "requested_quantity",
+  "model_version": "v1.0.0",
+  "trained_at_utc": "2026-12-29T13:19:35.883940+00:00",
+  "is_synthetic": true,
+  "disclaimer": "Trained and evaluated exclusively on 100% synthetic pharmacy simulation data. Not clinically validated and does not represent real hospital demand.",
+  "data_source": "postgresql.demand_history (read-only)",
+  "preprocessing_summary": {
+    "n_rows_input": 36500,
+    "n_rows_output": 36500,
+    "n_medicines": 50,
+    "missing_dates_filled": 0,
+    "zero_demand_days": 348,
+    "start_date": "2024-01-01",
+    "end_date": "2025-12-30"
+  },
+  "split": {
+    "strategy": "chronological_by_calendar_date",
+    "test_fraction": 0.2,
+    "train_start_date": "2024-01-01",
+    "train_end_date": "2025-08-06",
+    "train_feature_rows": 27700,
+    "internal_val_start_date": "2025-05-15",
+    "internal_val_rows": 4200,
+    "test_start_date": "2025-08-07",
+    "test_end_date": "2025-12-30",
+    "test_feature_rows": 7300,
+    "warmup_rows_dropped_lag30": 1500
+  },
+  "feature_names": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_30",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "rolling_mean_30",
+    "rolling_std_7",
+    "rolling_std_14",
+    "rolling_std_30",
+    "day_of_week",
+    "month",
+    "week_of_year",
+    "demand_growth_rate",
+    "recent_demand_trend",
+    "medicine_code"
+  ],
+  "lightgbm_hyperparameters": {
+    "objective": "regression",
+    "metric": "rmse",
+    "n_estimators": 249,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_child_samples": 30,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.5,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "best_iteration_early_stop": 249
+  },
+  "internal_validation_1step_lgbm": {
+    "n_observations": 4200,
+    "mae": 5.9236,
+    "rmse": 9.1055,
+    "wape": 0.1483,
+    "wape_pct": 14.83,
+    "total_actual": 167819.0,
+    "total_predicted": 167906.39,
+    "bias": 0.0208
+  },
+  "test_1step_ahead": {
+    "lightgbm_demand_regressor": {
+      "n_observations": 7300,
+      "mae": 5.7236,
+      "rmse": 8.9893,
+      "wape": 0.1479,
+      "wape_pct": 14.79,
+      "total_actual": 282470.0,
+      "total_predicted": 282256.41,
+      "bias": -0.0293
+    },
+    "moving_average_14d": {
+      "n_observations": 7300,
+      "mae": 7.0748,
+      "rmse": 11.2979,
+      "wape": 0.1828,
+      "wape_pct": 18.28,
+      "total_actual": 282470.0,
+      "total_predicted": 281664.29,
+      "bias": -0.1104
+    }
+  },
+  "horizons": {
+    "7": {
+      "horizon_days": 7,
+      "n_rolling_origins": 20,
+      "n_series_windows": 1000,
+      "origin_step_days": 7,
+      "lightgbm_demand_regressor": {
+        "n_observations": 7000,
+        "mae": 5.9153,
+        "rmse": 9.7341,
+        "wape": 0.1533,
+        "wape_pct": 15.33,
+        "total_actual": 270096.0,
+        "total_predicted": 267363.45,
+        "bias": -0.3904
+      },
+      "moving_average_7d": {
+        "n_observations": 7000,
+        "mae": 7.2175,
+        "rmse": 11.6845,
+        "wape": 0.1871,
+        "wape_pct": 18.71,
+        "total_actual": 270096.0,
+        "total_predicted": 269394.0,
+        "bias": -0.1003
+      },
+      "moving_average_14d": {
+        "n_observations": 7000,
+        "mae": 7.1734,
+        "rmse": 11.4597,
+        "wape": 0.1859,
+        "wape_pct": 18.59,
+        "total_actual": 270096.0,
+        "total_predicted": 269478.0,
+        "bias": -0.0883
+      },
+      "moving_average_30d": {
+        "n_observations": 7000,
+        "mae": 7.0808,
+        "rmse": 11.257,
+        "wape": 0.1835,
+        "wape_pct": 18.35,
+        "total_actual": 270096.0,
+        "total_predicted": 270977.23,
+        "bias": 0.1259
+      },
+      "comparison_vs_ma14": {
+        "baseline_model": "moving_average_14d",
+        "mae_diff_lgbm_minus_baseline": -1.2581,
+        "rmse_diff_lgbm_minus_baseline": -1.7256,
+        "wape_diff_lgbm_minus_baseline": -0.0326,
+        "lgbm_beats_baseline_mae": true,
+        "lgbm_beats_baseline_rmse": true,
+        "lgbm_beats_baseline_wape": true,
+        "medicines_where_lgbm_beats_baseline": 49,
+        "total_medicines_evaluated": 50,
+        "median_wape_diff": -0.0285
+      }
+    },
+    "14": {
+      "horizon_days": 14,
+      "n_rolling_origins": 19,
+      "n_series_windows": 950,
+      "origin_step_days": 7,
+      "lightgbm_demand_regressor": {
+        "n_observations": 13300,
+        "mae": 6.0302,
+        "rmse": 10.0241,
+        "wape": 0.1564,
+        "wape_pct": 15.64,
+        "total_actual": 512779.0,
+        "total_predicted": 506597.93,
+        "bias": -0.4647
+      },
+      "moving_average_7d": {
+        "n_observations": 13300,
+        "mae": 7.4078,
+        "rmse": 12.0468,
+        "wape": 0.1921,
+        "wape_pct": 19.21,
+        "total_actual": 512779.0,
+        "total_predicted": 511024.0,
+        "bias": -0.132
+      },
+      "moving_average_14d": {
+        "n_observations": 13300,
+        "mae": 7.2891,
+        "rmse": 11.6694,
+        "wape": 0.1891,
+        "wape_pct": 18.91,
+        "total_actual": 512779.0,
+        "total_predicted": 511599.0,
+        "bias": -0.0887
+      },
+      "moving_average_30d": {
+        "n_observations": 13300,
+        "mae": 7.1854,
+        "rmse": 11.4288,
+        "wape": 0.1864,
+        "wape_pct": 18.64,
+        "total_actual": 512779.0,
+        "total_predicted": 514589.13,
+        "bias": 0.1361
+      },
+      "comparison_vs_ma14": {
+        "baseline_model": "moving_average_14d",
+        "mae_diff_lgbm_minus_baseline": -1.2589,
+        "rmse_diff_lgbm_minus_baseline": -1.6453,
+        "wape_diff_lgbm_minus_baseline": -0.0327,
+        "lgbm_beats_baseline_mae": true,
+        "lgbm_beats_baseline_rmse": true,
+        "lgbm_beats_baseline_wape": true,
+        "medicines_where_lgbm_beats_baseline": 48,
+        "total_medicines_evaluated": 50,
+        "median_wape_diff": -0.0303
+      }
+    },
+    "30": {
+      "horizon_days": 30,
+      "n_rolling_origins": 17,
+      "n_series_windows": 850,
+      "origin_step_days": 7,
+      "lightgbm_demand_regressor": {
+        "n_observations": 25500,
+        "mae": 6.2942,
+        "rmse": 10.4694,
+        "wape": 0.1627,
+        "wape_pct": 16.27,
+        "total_actual": 986560.0,
+        "total_predicted": 973872.13,
+        "bias": -0.4976
+      },
+      "moving_average_7d": {
+        "n_observations": 25500,
+        "mae": 7.5473,
+        "rmse": 12.3841,
+        "wape": 0.1951,
+        "wape_pct": 19.51,
+        "total_actual": 986560.0,
+        "total_predicted": 979380.0,
+        "bias": -0.2816
+      },
+      "moving_average_14d": {
+        "n_observations": 25500,
+        "mae": 7.3984,
+        "rmse": 11.9557,
+        "wape": 0.1912,
+        "wape_pct": 19.12,
+        "total_actual": 986560.0,
+        "total_predicted": 980408.57,
+        "bias": -0.2412
+      },
+      "moving_average_30d": {
+        "n_observations": 25500,
+        "mae": 7.3661,
+        "rmse": 11.7497,
+        "wape": 0.1904,
+        "wape_pct": 19.04,
+        "total_actual": 986560.0,
+        "total_predicted": 985764.0,
+        "bias": -0.0312
+      },
+      "comparison_vs_ma14": {
+        "baseline_model": "moving_average_14d",
+        "mae_diff_lgbm_minus_baseline": -1.1042,
+        "rmse_diff_lgbm_minus_baseline": -1.4863,
+        "wape_diff_lgbm_minus_baseline": -0.0285,
+        "lgbm_beats_baseline_mae": true,
+        "lgbm_beats_baseline_rmse": true,
+        "lgbm_beats_baseline_wape": true,
+        "medicines_where_lgbm_beats_baseline": 46,
+        "total_medicines_evaluated": 50,
+        "median_wape_diff": -0.0235
+      }
+    }
+  },
+  "feature_importance_gain": [
+    {
+      "feature": "rolling_mean_30",
+      "gain": 133354908.45,
+      "share": 0.4035
+    },
+    {
+      "feature": "rolling_mean_7",
+      "gain": 114648819.7,
+      "share": 0.3469
+    },
+    {
+      "feature": "rolling_mean_14",
+      "gain": 44516643.44,
+      "share": 0.1347
+    },
+    {
+      "feature": "lag_1",
+      "gain": 16507246.57,
+      "share": 0.0499
+    },
+    {
+      "feature": "day_of_week",
+      "gain": 8301336.55,
+      "share": 0.0251
+    },
+    {
+      "feature": "medicine_code",
+      "gain": 3806621.03,
+      "share": 0.0115
+    },
+    {
+      "feature": "lag_14",
+      "gain": 3290713.06,
+      "share": 0.01
+    },
+    {
+      "feature": "lag_7",
+      "gain": 1125368.42,
+      "share": 0.0034
+    },
+    {
+      "feature": "rolling_std_7",
+      "gain": 869331.82,
+      "share": 0.0026
+    },
+    {
+      "feature": "rolling_std_14",
+      "gain": 860309.47,
+      "share": 0.0026
+    },
+    {
+      "feature": "demand_growth_rate",
+      "gain": 740266.69,
+      "share": 0.0022
+    },
+    {
+      "feature": "recent_demand_trend",
+      "gain": 730841.25,
+      "share": 0.0022
+    },
+    {
+      "feature": "rolling_std_30",
+      "gain": 692178.73,
+      "share": 0.0021
+    },
+    {
+      "feature": "lag_30",
+      "gain": 616520.04,
+      "share": 0.0019
+    },
+    {
+      "feature": "week_of_year",
+      "gain": 370970.27,
+      "share": 0.0011
+    },
+    {
+      "feature": "month",
+      "gain": 102577.18,
+      "share": 0.0003
+    }
+  ],
+  "artifacts": {
+    "lightgbm_model": "demand_forecaster_lgbm_v1.0.0.joblib",
+    "baseline_model": "demand_baseline_ma14_v1.0.0.joblib",
+    "metrics_json": "demand_forecast_metrics_v1.0.0.json",
+    "comparison_chart": "demand_forecast_comparison_v1.0.0.png"
+  }
+}

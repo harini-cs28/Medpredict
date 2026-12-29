@@ -1,0 +1,37 @@
+{
+  "is_synthetic": true,
+  "disclaimer": "100% synthetic academic simulation data. Does not represent real hospital, supplier, or pharmacy observations. Not clinically validated.",
+  "pharmacy_id": "PHARM-001",
+  "random_seed": 42,
+  "simulation_start_date": "2024-01-01",
+  "simulation_end_date": "2025-12-30",
+  "num_days": 730,
+  "num_medicines": 50,
+  "num_suppliers": 10,
+  "row_counts": {
+    "medicines": 50,
+    "suppliers": 10,
+    "demand_history": 36500,
+    "inventory_history": 36500,
+    "purchase_orders": 1809,
+    "stockout_events": 2999
+  },
+  "summary_stats": {
+    "total_medicine_days": 36500,
+    "stockout_days": 2999,
+    "stockout_day_rate": 0.0822,
+    "medicines_with_stockouts": 38,
+    "zero_demand_days": 348,
+    "delivered_or_partial_pos": 1795,
+    "pending_pos": 14,
+    "delayed_po_rate": 0.2685,
+    "partial_po_rate": 0.1593,
+    "stockout_causes": {
+      "supplier_delay": 1448,
+      "inventory_depletion": 906,
+      "demand_surge": 348,
+      "combined_delay_and_surge": 283,
+      "partial_delivery": 14
+    }
+  }
+}
